@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flask: アプリ起動 (1.pomodoro)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/1.pomodoro/app.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "FLASK_ENV": "development"
+            }
+        }
+    ]
+}
